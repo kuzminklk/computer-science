@@ -1,0 +1,116 @@
+[submodule "alchemy"]
+	path = alchemy
+	url = git@github.com:kuzminklk/alchemy.git
+	branch = main
+[submodule "artificial-intelligence"]
+	path = artificial-intelligence
+	url = git@github.com:kuzminklk/artificial-intelligence.git
+	branch = main
+[submodule "chainlink"]
+	path = chainlink
+	url = git@github.com:kuzminklk/chainlink.git
+	branch = main
+[submodule "codepen"]
+	path = codepen
+	url = git@github.com:kuzminklk/codepen.git
+	branch = main
+[submodule "cyfrin-updraft"]
+	path = cyfrin-updraft
+	url = git@github.com:kuzminklk/cyfrin-updraft.git
+	branch = main
+[submodule "dave-gray"]
+	path = dave-gray
+	url = git@github.com:kuzminklk/dave-gray.git
+	branch = main
+[submodule "doka"]
+	path = doka
+	url = git@github.com:kuzminklk/doka.git
+	branch = main
+[submodule "eth-build"]
+	path = eth-build
+	url = git@github.com:kuzminklk/eth-build.git
+	branch = main
+[submodule "flask"]
+	path = flask
+	url = git@github.com:kuzminklk/flask.git
+	branch = main
+[submodule "foundry"]
+	path = foundry
+	url = git@github.com:kuzminklk/foundry.git
+	branch = main
+[submodule "git"]
+	path = git
+	url = git@github.com:kuzminklk/git.git
+	branch = main
+[submodule "hardhat"]
+	path = hardhat
+	url = git@github.com:kuzminklk/hardhat.git
+	branch = main
+[submodule "harvard"]
+	path = harvard
+	url = git@github.com:kuzminklk/harvard.git
+	branch = main
+[submodule "james-q"]
+	path = james-q
+	url = git@github.com:kuzminklk/james-q.git
+	branch = main
+[submodule "jest"]
+	path = jest
+	url = git@github.com:kuzminklk/jest.git
+	branch = main
+[submodule "mdn"]
+	path = mdn
+	url = git@github.com:kuzminklk/mdn.git
+	branch = main
+[submodule "metanit"]
+	path = metanit
+	url = git@github.com:kuzminklk/metanit.git
+	branch = main
+[submodule "mosh"]
+	path = mosh
+	url = git@github.com:kuzminklk/mosh.git
+	branch = main
+[submodule "next-js"]
+	path = next-js
+	url = git@github.com:kuzminklk/next-js.git
+	branch = main
+[submodule "node-js"]
+	path = node-js
+	url = git@github.com:kuzminklk/node-js.git
+	branch = main
+[submodule "openzeppelin"]
+	path = openzeppelin
+	url = git@github.com:kuzminklk/openzeppelin.git
+	branch = main
+[submodule "own"]
+	path = own
+	url = git@github.com:kuzminklk/own.git
+	branch = main
+[submodule "react"]
+	path = react
+	url = git@github.com:kuzminklk/react.git
+	branch = main
+[submodule "roadmap"]
+	path = roadmap
+	url = git@github.com:kuzminklk/roadmap.git
+	branch = main
+[submodule "sass"]
+	path = sass
+	url = git@github.com:kuzminklk/sass.git
+	branch = main
+[submodule "solidity"]
+	path = solidity
+	url = git@github.com:kuzminklk/solidity.git
+	branch = main
+[submodule "typescript"]
+	path = typescript
+	url = git@github.com:kuzminklk/typescript.git
+	branch = main
+[submodule "vite"]
+	path = vite
+	url = git@github.com:kuzminklk/vite.git
+	branch = main
+[submodule "w3schools"]
+	path = w3schools
+	url = git@github.com:kuzminklk/w3school.git
+	branch = main
